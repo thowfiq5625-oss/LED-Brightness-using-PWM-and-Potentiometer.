@@ -11,7 +11,7 @@ To control the brightness of an LED using **Pulse Width Modulation (PWM)** by va
 | 2      | LED                   |           1 |
 | 3      | Potentiometer (10 kΩ) |           1 |
 | 4      | Resistor (220 Ω)      |           1 |
-| 5      | Breadboard            |           1 |
+| 5      | Breadboard            |           1 | 
 | 6      | Jumper wires          | As required |
 | 7      | USB cable             |           1 |
 
